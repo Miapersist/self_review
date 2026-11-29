@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1795944985963,
+  "updatedAt": 1795945137171,
   "records": [
     {
       "id": "1788318521114.329",
@@ -3051,6 +3051,42 @@
       "event": "晚上实在是有些烦，就想着那就去健身",
       "thoughts": "",
       "action": "在深思，所谓的秩序其实非常难得到，自己的随心导致了期望的秩序发生了变化",
+      "result": "没有结果",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
+      "id": "mx1nd3ywasdnz",
+      "date": "2026-11-28",
+      "emotions": [],
+      "isDraft": true,
+      "createdAt": 0,
+      "updatedAt": 0,
+      "event": "终于看完了宅门",
+      "thoughts": "",
+      "action": "",
+      "result": "",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
+      "id": "mx1n9wwdp84ux",
+      "date": "2026-11-28",
+      "emotions": [
+        "专注",
+        "惬意",
+        "安宁"
+      ],
+      "isDraft": false,
+      "createdAt": 1795944991904,
+      "updatedAt": 1795945134949,
+      "event": "在家照旧打扫卫生，然后把鞋子洗了；然后跟叮叮聊天，本来不想出门，但是看到天气那么好，所以我还是出门走了一下，因为没有单车，所以走在附近小区楼下看了一会鸟和书，中途还躺着睡了一会。",
+      "thoughts": "",
+      "action": "舒缓了一下情绪",
       "result": "没有结果",
       "reframe": "",
       "nextAction": "",
