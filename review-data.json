@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1795945137171,
+  "updatedAt": 1795945287103,
   "records": [
     {
       "id": "1788318521114.329",
@@ -3058,22 +3058,6 @@
       "selfDiscovery": ""
     },
     {
-      "id": "mx1nd3ywasdnz",
-      "date": "2026-11-28",
-      "emotions": [],
-      "isDraft": true,
-      "createdAt": 0,
-      "updatedAt": 0,
-      "event": "终于看完了宅门",
-      "thoughts": "",
-      "action": "",
-      "result": "",
-      "reframe": "",
-      "nextAction": "",
-      "nextResult": "",
-      "selfDiscovery": ""
-    },
-    {
       "id": "mx1n9wwdp84ux",
       "date": "2026-11-28",
       "emotions": [
@@ -3088,6 +3072,25 @@
       "thoughts": "",
       "action": "舒缓了一下情绪",
       "result": "没有结果",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
+      "id": "mx1nd3ywasdnz",
+      "date": "2026-11-28",
+      "emotions": [
+        "释然",
+        "冷静"
+      ],
+      "isDraft": false,
+      "createdAt": 1795945137811,
+      "updatedAt": 1795945286331,
+      "event": "终于看完了宅门，虽然感叹他们的感情故事是波折的，但是发现因为不够接地气导致了那些误解和不该有的偏差发生。在本该是青梅竹马名正言顺的情况，他们因为不愿意更主动，错失了获得幸福的能力。",
+      "thoughts": "",
+      "action": "总结：\n1、要好好过日子\n2、不要太过于崇尚所谓的道德高尚，宗教信仰\n跟阿1聊了一会天",
+      "result": "没有",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
