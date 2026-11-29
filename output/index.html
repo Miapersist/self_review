@@ -3407,6 +3407,12 @@ W.ghPull = function(silent){
     })
     .catch(function(e){ if(!silent) toast('拉取失败：'+e.message); });
 };
+/* 定时推送用签名：不含 updatedAt/Date.now，避免每次比较都判为「有变化」 */
+function srSig(){
+  return JSON.stringify({ records:allEntries(), weeks:S.wk, months:S.mo, mlinks:S.mlinks });
+}
+var SR_PUSH_MS = 10*60*1000;    /* 至少每 10 分钟主动推一次云端 */
+var __srLastSig = '';
 W.ghPush = function(silent){
   if(!ghReady()) return Promise.resolve();
   /* 覆盖安全闸：本地条目数少于云端时，绝不把云端冲掉 —— 先拉再写 */
@@ -3429,6 +3435,7 @@ W.ghPush = function(silent){
       .then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
       .then(function(j){
         S.gh.sha = j.content && j.content.sha;
+        __srLastSig = srSig();
         if(!silent) toast('已推送到云端');
       })
       .catch(function(e){
@@ -3552,6 +3559,13 @@ document.addEventListener('keydown', function(e){
   try{
     if(ghReadyPull()) W.ghPull(1).catch(function(){});
   }catch(e){}
+  // 云端兜底：每 10 分钟主动比对一次，本机内容与上次推送不一致就补推；一致则不产生空提交
+  setInterval(function(){
+    if(!(S.gh.token && S.gh.owner && S.gh.repo)) return;
+    if(S._pulling) return;
+    try{ if(srSig()===__srLastSig) return; }catch(e){ return; }
+    W.ghPush(1);
+  }, SR_PUSH_MS);
 })();
 </script>
 </body>
