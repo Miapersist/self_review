@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1796183996258,
+  "updatedAt": 1796184078519,
   "records": [
     {
       "id": "1788318521114.329",
@@ -3288,6 +3288,24 @@
       "thoughts": "",
       "action": "我表示知道了 然后同步消息给姐夫了 也问了下直接领导有没有其他项目 都没什么消息",
       "result": "没什么结果",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
+      "id": "mx5lkpr7oxcsn",
+      "date": "2026-12-02",
+      "emotions": [
+        "释然"
+      ],
+      "isDraft": true,
+      "createdAt": 1796184003255,
+      "updatedAt": 1796184072945,
+      "event": "早上跟大柠发消息，没回；刚好刷小红书有个个人游戏开发，分享了自己的塔罗工具，测了一波结果，内心感觉到自己确实现阶段无力支撑感情了，既然如此那就放过彼此放下吧",
+      "thoughts": "",
+      "action": "没有hui",
+      "result": "",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
