@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1796182246807,
+  "updatedAt": 1796182381196,
   "records": [
     {
       "id": "1788318521114.329",
@@ -3218,14 +3218,16 @@
     {
       "id": "mx5kium0plzxr",
       "date": "2026-12-01",
-      "emotions": [],
-      "isDraft": true,
+      "emotions": [
+        "担忧"
+      ],
+      "isDraft": false,
       "createdAt": 1796182237134,
-      "updatedAt": 1796182242522,
-      "event": "今天还是照常推进工作，忙起来",
+      "updatedAt": 1796182379696,
+      "event": "今天还是照常推进工作，忙起来就没时间想太多的过去了，也努力让同事大哥帮忙推了下工作",
       "thoughts": "",
-      "action": "",
-      "result": "",
+      "action": "能做的都做了，做完之后跟姐夫同步了情况，就这样吧",
+      "result": "没有什么结果",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
