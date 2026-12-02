@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1796182381196,
+  "updatedAt": 1796183437805,
   "records": [
     {
       "id": "1788318521114.329",
@@ -3228,6 +3228,25 @@
       "thoughts": "",
       "action": "能做的都做了，做完之后跟姐夫同步了情况，就这样吧",
       "result": "没有什么结果",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
+      "id": "mx5km331kttnv",
+      "date": "2026-12-01",
+      "emotions": [
+        "失落",
+        "不自在"
+      ],
+      "isDraft": false,
+      "createdAt": 1796183336174,
+      "updatedAt": 1796183436358,
+      "event": "昨天跟大柠说了一句越界的话，对方表达了不舒服",
+      "thoughts": "",
+      "action": "我立刻表达了不好意思，我想着这只是单次事件，所以还是想保持沟通轻度沟通",
+      "result": "没有",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
