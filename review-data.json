@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1796183559830,
+  "updatedAt": 1796183996258,
   "records": [
     {
       "id": "1788318521114.329",
@@ -3274,14 +3274,20 @@
     {
       "id": "mx5lakny54n60",
       "date": "2026-12-02",
-      "emotions": [],
-      "isDraft": true,
+      "emotions": [
+        "困扰",
+        "担忧",
+        "无望",
+        "消沉",
+        "心灰意冷"
+      ],
+      "isDraft": false,
       "createdAt": 1796183530398,
-      "updatedAt": 1796183549165,
-      "event": "今天主动跟项目负责人沟通了工作的事情，了解到了就是项目成本hold不住了，",
+      "updatedAt": 1796183994866,
+      "event": "今天主动跟项目负责人沟通了工作的事情，了解到了就是项目成本hold不住了，说明年就会陆续释放人员",
       "thoughts": "",
-      "action": "",
-      "result": "",
+      "action": "我表示知道了 然后同步消息给姐夫了 也问了下直接领导有没有其他项目 都没什么消息",
+      "result": "没什么结果",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
