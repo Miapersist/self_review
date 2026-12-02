@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1796183498422,
+  "updatedAt": 1796183559830,
   "records": [
     {
       "id": "1788318521114.329",
@@ -3255,11 +3255,30 @@
     {
       "id": "mx5l8qf7ld9f4",
       "date": "2026-12-01",
+      "emotions": [
+        "知足",
+        "平和"
+      ],
+      "isDraft": false,
+      "createdAt": 1796183445154,
+      "updatedAt": 1796183520442,
+      "event": "因为这几天一连串发生了一些不太好的事情，脑子和身体也忙了挺久，所以想刷下手机，解解压，早点睡",
+      "thoughts": "",
+      "action": "11点睡觉",
+      "result": "晚上醒了一次，后面又睡回去了",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
+      "id": "mx5lakny54n60",
+      "date": "2026-12-02",
       "emotions": [],
       "isDraft": true,
-      "createdAt": 1796183445154,
-      "updatedAt": 1796183485097,
-      "event": "因为这几天一连串发生了一些不太好的事情，脑子和身体也忙了挺久，所以想刷下手机，解解压，早点睡",
+      "createdAt": 1796183530398,
+      "updatedAt": 1796183549165,
+      "event": "今天主动跟项目负责人沟通了工作的事情，了解到了就是项目成本hold不住了，",
       "thoughts": "",
       "action": "",
       "result": "",
