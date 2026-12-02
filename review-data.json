@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1796183437805,
+  "updatedAt": 1796183498422,
   "records": [
     {
       "id": "1788318521114.329",
@@ -3247,6 +3247,22 @@
       "thoughts": "",
       "action": "我立刻表达了不好意思，我想着这只是单次事件，所以还是想保持沟通轻度沟通",
       "result": "没有",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
+      "id": "mx5l8qf7ld9f4",
+      "date": "2026-12-01",
+      "emotions": [],
+      "isDraft": true,
+      "createdAt": 1796183445154,
+      "updatedAt": 1796183485097,
+      "event": "因为这几天一连串发生了一些不太好的事情，脑子和身体也忙了挺久，所以想刷下手机，解解压，早点睡",
+      "thoughts": "",
+      "action": "",
+      "result": "",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
