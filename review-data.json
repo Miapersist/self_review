@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1796175046308,
+  "updatedAt": 1796182246807,
   "records": [
     {
       "id": "1788318521114.329",
@@ -3214,6 +3214,22 @@
       "nextAction": "",
       "nextResult": "",
       "selfDiscovery": ""
+    },
+    {
+      "id": "mx5kium0plzxr",
+      "date": "2026-12-01",
+      "emotions": [],
+      "isDraft": true,
+      "createdAt": 1796182237134,
+      "updatedAt": 1796182242522,
+      "event": "今天还是照常推进工作，忙起来",
+      "thoughts": "",
+      "action": "",
+      "result": "",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
     }
   ],
   "weeks": {
@@ -4072,6 +4088,16 @@
       }
     },
     "2026-11-23": {
+      "focus": [],
+      "links": [],
+      "abs": {},
+      "actions": [],
+      "updatedAt": 0,
+      "done": false,
+      "doneAt": 0,
+      "snap": null
+    },
+    "2026-11-30": {
       "focus": [],
       "links": [],
       "abs": {},
