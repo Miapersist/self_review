@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1796184078519,
+  "updatedAt": 1796184206334,
   "records": [
     {
       "id": "1788318521114.329",
@@ -3299,13 +3299,13 @@
       "emotions": [
         "释然"
       ],
-      "isDraft": true,
+      "isDraft": false,
       "createdAt": 1796184003255,
-      "updatedAt": 1796184072945,
+      "updatedAt": 1796184088350,
       "event": "早上跟大柠发消息，没回；刚好刷小红书有个个人游戏开发，分享了自己的塔罗工具，测了一波结果，内心感觉到自己确实现阶段无力支撑感情了，既然如此那就放过彼此放下吧",
       "thoughts": "",
-      "action": "没有hui",
-      "result": "",
+      "action": "没有回的话我也不会主动找了",
+      "result": "没有",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
