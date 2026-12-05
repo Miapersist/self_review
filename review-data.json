@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1796442206804,
+  "updatedAt": 1796442267685,
   "records": [
     {
       "id": "1788318521114.329",
@@ -3376,13 +3376,16 @@
     {
       "id": "mx9v5w0qms2nn",
       "date": "2026-12-03",
-      "emotions": [],
+      "emotions": [
+        "消沉",
+        "精疲力尽"
+      ],
       "isDraft": true,
       "createdAt": 1796441971460,
-      "updatedAt": 1796441973524,
-      "event": "跟大柠讨论了",
+      "updatedAt": 1796442267436,
+      "event": "跟大柠讨论了关于坏事的定义",
       "thoughts": "",
-      "action": "",
+      "action": "感受到了对方对很多事情看得很极端，并且过于内缩，",
       "result": "",
       "reframe": "",
       "nextAction": "",
