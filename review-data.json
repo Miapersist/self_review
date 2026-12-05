@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1796441688309,
+  "updatedAt": 1796441827964,
   "records": [
     {
       "id": "1788318521114.329",
@@ -3345,6 +3345,29 @@
       "thoughts": "",
       "action": "聊完就结束吧，分析完也还是得好好做事，下次注意这些点",
       "result": "没有",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
+      "id": "mx9uzzgv7xk2o",
+      "date": "2026-12-03",
+      "emotions": [
+        "紧张",
+        "焦虑",
+        "紧绷",
+        "压力",
+        "疲惫",
+        "心灰意冷"
+      ],
+      "isDraft": false,
+      "createdAt": 1796441692802,
+      "updatedAt": 1796441826460,
+      "event": "在这份项目工作上尽力了所有的尝试，没有好的结果，于是找其他机会（找直属领导要新机会，改简历）",
+      "thoughts": "",
+      "action": "安排白天干事，晚上就准备简历（在线版）",
+      "result": "没有结果，只是按期把简历发出去了；",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
