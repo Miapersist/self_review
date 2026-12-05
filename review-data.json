@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1796442267685,
+  "updatedAt": 1796442328540,
   "records": [
     {
       "id": "1788318521114.329",
@@ -3380,13 +3380,13 @@
         "消沉",
         "精疲力尽"
       ],
-      "isDraft": true,
+      "isDraft": false,
       "createdAt": 1796441971460,
-      "updatedAt": 1796442267436,
+      "updatedAt": 1796442303558,
       "event": "跟大柠讨论了关于坏事的定义",
       "thoughts": "",
-      "action": "感受到了对方对很多事情看得很极端，并且过于内缩，",
-      "result": "",
+      "action": "感受到了对方对很多事情看得很极端，并且过于内缩，当然每个人都有每个人的局限性，既然看到了局限性会影响到自己，那就只能自己放弃执着，减少投入",
+      "result": "没有",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
@@ -3423,6 +3423,22 @@
       "thoughts": "",
       "action": "虽然是小事，但是看到了对方对我的时间安排不太尊重；\n表示理解，并看周天天气情况再做出行打算，不一定非要跟她出门",
       "result": "没有结果，只是在想有的时候长期的高投入和包容不一定对。",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
+      "id": "mx9vddpxkb9ni",
+      "date": "2026-12-04",
+      "emotions": [],
+      "isDraft": true,
+      "createdAt": 1796442321513,
+      "updatedAt": 1796442325696,
+      "event": "最近压力很大，并且各种不顺心的事情发生，虽然",
+      "thoughts": "",
+      "action": "",
+      "result": "",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
