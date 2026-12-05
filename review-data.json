@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1796441962207,
+  "updatedAt": 1796442141349,
   "records": [
     {
       "id": "1788318521114.329",
@@ -3374,6 +3374,22 @@
       "selfDiscovery": ""
     },
     {
+      "id": "mx9v5w0qms2nn",
+      "date": "2026-12-03",
+      "emotions": [],
+      "isDraft": true,
+      "createdAt": 1796441971460,
+      "updatedAt": 1796441973524,
+      "event": "跟大柠讨论了",
+      "thoughts": "",
+      "action": "",
+      "result": "",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
       "id": "mx9v2z4s7n9fi",
       "date": "2026-12-04",
       "emotions": [
@@ -3386,6 +3402,24 @@
       "thoughts": "",
       "action": "没有，后补了一个简历pdf给对方",
       "result": "反思自己有时候确实不着实际了，少考虑实际情况和后果吧",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
+      "id": "mx9v6m2nl3i63",
+      "date": "2026-12-04",
+      "emotions": [
+        "疏远"
+      ],
+      "isDraft": false,
+      "createdAt": 1796442006551,
+      "updatedAt": 1796442140090,
+      "event": "周五晚上本来跟1约了吃饭，但是后面又说她忘记了跟闺蜜有约",
+      "thoughts": "",
+      "action": "虽然是小事，但是看到了对方对我的时间安排不太尊重；\n表示理解，并看周天天气情况再做出行打算，不一定非要跟她出门",
+      "result": "没有结果，只是在想有的时候长期的高投入和包容不一定对。",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
