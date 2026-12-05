@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1796442798669,
+  "updatedAt": 1796443068145,
   "records": [
     {
       "id": "1788318521114.329",
@@ -3502,6 +3502,24 @@
       "thoughts": "",
       "action": "坚持住，做回朋友，不要企图通过额外投入改变什么",
       "result": "没有",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
+      "id": "mx9vo89dfcnrj",
+      "date": "2026-12-05",
+      "emotions": [
+        "平静"
+      ],
+      "isDraft": false,
+      "createdAt": 1796442857904,
+      "updatedAt": 1796443066582,
+      "event": "每次周六早上都需要打扫卫生，这种生活的琐事梳理一下SOP，快速完成",
+      "thoughts": "",
+      "action": "1、洗一周的衣服、晾衣服（可周五晚执行）\n2、周六早吸地、拖地、整理一下布局\n3、猫咪的清理（猫砂盆、剪指甲、逗玩、洗猫饭碗等、擦澡【1个月一次】）\n4、天气好就洗被子被罩",
+      "result": "没，不会做到一半被打断然后忘记做什么",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
