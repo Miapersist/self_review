@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1796441827964,
+  "updatedAt": 1796441962207,
   "records": [
     {
       "id": "1788318521114.329",
@@ -3368,6 +3368,24 @@
       "thoughts": "",
       "action": "安排白天干事，晚上就准备简历（在线版）",
       "result": "没有结果，只是按期把简历发出去了；",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
+      "id": "mx9v2z4s7n9fi",
+      "date": "2026-12-04",
+      "emotions": [
+        "深思"
+      ],
+      "isDraft": false,
+      "createdAt": 1796441831437,
+      "updatedAt": 1796441960974,
+      "event": "简历（在线版）终于搞出来发给朱婷婷了，但是还是要的个人简历pdf，有的时候现实和预期（自己以为炫酷和有特点的东西）并不一致，在外包公司更需要的是本质的现实的东西，而不是看起来炫酷的内容",
+      "thoughts": "",
+      "action": "没有，后补了一个简历pdf给对方",
+      "result": "反思自己有时候确实不着实际了，少考虑实际情况和后果吧",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
