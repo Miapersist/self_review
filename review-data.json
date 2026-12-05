@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1796442141349,
+  "updatedAt": 1796442206804,
   "records": [
     {
       "id": "1788318521114.329",
@@ -3439,6 +3439,25 @@
       "event": "在感情中，不改变，多筛选，改变的成本太高，且投入产出比过低，既然如此，放手也是一种美德",
       "thoughts": "",
       "action": "自己克制联系，多关注自己，找对自己有用的事情做",
+      "result": "没有",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
+      "id": "mx9v9r6fjqtqm",
+      "date": "2026-12-05",
+      "emotions": [
+        "委屈",
+        "精疲力尽"
+      ],
+      "isDraft": false,
+      "createdAt": 1796442152771,
+      "updatedAt": 1796442205409,
+      "event": "2天没有联系大柠，虽然有的时候还是会有点撕扯，但是知道这是应该做的。",
+      "thoughts": "",
+      "action": "坚持住，做回朋友，不要企图通过额外投入改变什么",
       "result": "没有",
       "reframe": "",
       "nextAction": "",
