@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1796614227435,
+  "updatedAt": 1796614288607,
   "records": [
     {
       "id": "1788318521114.329",
@@ -4521,10 +4521,21 @@
       ],
       "links": [],
       "abs": {
-        "state": "焦虑、"
+        "state": "内心还是隐隐约约地焦虑、身体状态在恢复健身频率之后变得肌肉量增长了",
+        "care": "工作",
+        "people": "阿1、同事彭大哥"
       },
-      "actions": [],
-      "updatedAt": 1796614226685,
+      "actions": [
+        {
+          "what": "",
+          "when": "",
+          "where": "",
+          "who": "",
+          "how": "",
+          "much": ""
+        }
+      ],
+      "updatedAt": 1796614286812,
       "done": false,
       "doneAt": 0,
       "snap": null
