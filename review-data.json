@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1796613991623,
+  "updatedAt": 1796614042563,
   "records": [
     {
       "id": "1788318521114.329",
@@ -4441,13 +4441,15 @@
           "a": "mx1n44suyc6t6",
           "b": "mx1n7j6b9kdhj",
           "type": "direct",
-          "cause": "",
-          "transfer": ""
+          "cause": "烦恼可以用运动来排解",
+          "transfer": "任何烦心的场景"
         }
       ],
-      "abs": {},
+      "abs": {
+        "state": "不太好"
+      },
       "actions": [],
-      "updatedAt": 1796613991500,
+      "updatedAt": 1796614042423,
       "done": false,
       "doneAt": 0,
       "snap": null
