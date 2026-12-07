@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1796613916098,
+  "updatedAt": 1796613991623,
   "records": [
     {
       "id": "1788318521114.329",
@@ -4425,12 +4425,29 @@
     },
     "2026-11-23": {
       "focus": [
-        "mwtzz0d0hjybb"
+        "mwtzz0d0hjybb",
+        "mwxcn6o49krsm",
+        "mx1ngguo54xo4"
       ],
-      "links": [],
+      "links": [
+        {
+          "a": "mwxcklc6n7mg2",
+          "b": "mwxcn6o49krsm",
+          "type": "odd",
+          "cause": "",
+          "transfer": "激素影响情绪的波动"
+        },
+        {
+          "a": "mx1n44suyc6t6",
+          "b": "mx1n7j6b9kdhj",
+          "type": "direct",
+          "cause": "",
+          "transfer": ""
+        }
+      ],
       "abs": {},
       "actions": [],
-      "updatedAt": 1796613913353,
+      "updatedAt": 1796613991500,
       "done": false,
       "doneAt": 0,
       "snap": null
