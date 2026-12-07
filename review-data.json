@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1796614166011,
+  "updatedAt": 1796614227435,
   "records": [
     {
       "id": "1788318521114.329",
@@ -4514,11 +4514,17 @@
       }
     },
     "2026-11-30": {
-      "focus": [],
+      "focus": [
+        "mxcn8g94hiomv",
+        "mx9uyfj4plqmh",
+        "mx9uzzgv7xk2o"
+      ],
       "links": [],
-      "abs": {},
+      "abs": {
+        "state": "焦虑、"
+      },
       "actions": [],
-      "updatedAt": 0,
+      "updatedAt": 1796614226685,
       "done": false,
       "doneAt": 0,
       "snap": null
