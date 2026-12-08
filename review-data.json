@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1796635206170,
+  "updatedAt": 1796696438045,
   "records": [
     {
       "id": "1788318521114.329",
@@ -3617,6 +3617,22 @@
       "thoughts": "",
       "action": "之后如果是涉及业务操作比较多的场景，其实还是可以把这一步留住自己做的",
       "result": "工作经验++",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
+      "id": "mxe2mtxmwcp14",
+      "date": "2026-12-08",
+      "emotions": [],
+      "isDraft": true,
+      "createdAt": 1796696385896,
+      "updatedAt": 1796696433492,
+      "event": "跟开发同事出去冒了2根，聊了一下去西藏新疆的旅途，他开车过去然后把车托运回来也就2000，没我预期贵",
+      "thoughts": "",
+      "action": "",
+      "result": "",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
