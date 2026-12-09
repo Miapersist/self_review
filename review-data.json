@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1796696498987,
+  "updatedAt": 1796794058830,
   "records": [
     {
       "id": "1788318521114.329",
@@ -3637,6 +3637,25 @@
       "thoughts": "",
       "action": "之前找他抽了挺久的，也算是还一下烟情。",
       "result": "没有",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
+      "id": "mxfoohh9sm6sb",
+      "date": "2026-12-08",
+      "emotions": [
+        "不安",
+        "焦虑"
+      ],
+      "isDraft": false,
+      "createdAt": 1796793879004,
+      "updatedAt": 1796794057517,
+      "event": "昨天晚上安排好了要去健身，健身之前去把我的联通卡搞好了，不过运动的时候有点忍不住在回忆旧的crush，晚上回去吃饭的时候吃完蘑菇煮肉，还吃了零食（锅巴、红枣），可能是缺少了慢碳，所以很想吃锅巴这种碳水。",
+      "thoughts": "",
+      "action": "吃得不算太多，下楼丢了个垃圾，抽根烟，不多judge自己了",
+      "result": "没有，第二天还是维持105.4",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
