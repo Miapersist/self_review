@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1796794058830,
+  "updatedAt": 1796794239136,
   "records": [
     {
       "id": "1788318521114.329",
@@ -3656,6 +3656,26 @@
       "thoughts": "",
       "action": "吃得不算太多，下楼丢了个垃圾，抽根烟，不多judge自己了",
       "result": "没有，第二天还是维持105.4",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
+      "id": "mxfosoa9xunyd",
+      "date": "2026-12-08",
+      "emotions": [
+        "提防",
+        "疲惫",
+        "闷闷不乐"
+      ],
+      "isDraft": false,
+      "createdAt": 1796794072242,
+      "updatedAt": 1796794237786,
+      "event": "昨晚做梦了（最近没喝咖啡+运动就容易睡得很沉），模模糊糊地应该是跟crush相关，不过连脸都不清晰了，导致今天起来之后心情一般，还会持续想到",
+      "thoughts": "",
+      "action": "做事，彭大哥说可以试试自动投递简历的工具，于是早上就干活来摆脱一些杂念",
+      "result": "做出来了对应的产品，虽然姐夫说不要投，但是至少是一个小工具，看看能不能产品化售卖吧",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
