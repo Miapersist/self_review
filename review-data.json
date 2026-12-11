@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1796794239136,
+  "updatedAt": 1796966231921,
   "records": [
     {
       "id": "1788318521114.329",
@@ -3676,6 +3676,25 @@
       "thoughts": "",
       "action": "做事，彭大哥说可以试试自动投递简历的工具，于是早上就干活来摆脱一些杂念",
       "result": "做出来了对应的产品，虽然姐夫说不要投，但是至少是一个小工具，看看能不能产品化售卖吧",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
+      "id": "mxij980umce9s",
+      "date": "2026-12-09",
+      "emotions": [
+        "无力",
+        "无精打采"
+      ],
+      "isDraft": false,
+      "createdAt": 1796966171904,
+      "updatedAt": 1796966230992,
+      "event": "开始有些上班不想起，懈怠的感觉出现，早上特别不想起来",
+      "thoughts": "",
+      "action": "还是起来了，把事情都做好（先把联通卡给搞好，然后照常打球），周四再请假",
+      "result": "没",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
