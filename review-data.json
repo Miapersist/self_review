@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1796966293450,
+  "updatedAt": 1796976889073,
   "records": [
     {
       "id": "1788318521114.329",
@@ -3713,6 +3713,25 @@
       "thoughts": "",
       "action": "",
       "result": "无",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
+      "id": "mxijc8t27xgil",
+      "date": "2026-12-10",
+      "emotions": [
+        "平和",
+        "生气"
+      ],
+      "isDraft": false,
+      "createdAt": 1796966305107,
+      "updatedAt": 1796966431826,
+      "event": "本来要请彭老哥吃疯狂星期四的，结果卡单了，不过他火速点了一份，说下周再让我请他",
+      "thoughts": "",
+      "action": "答应了，然后去退款了，下周请客就分开2份点呗，给他备注鸡胸和鸡腿",
+      "result": "没，吃完然后晚上等他一起下班，我就直接回南沙了，把裤子给梦梦去洗了，然后打算周六去加个油的",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
