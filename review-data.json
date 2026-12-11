@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1796966231921,
+  "updatedAt": 1796966293450,
   "records": [
     {
       "id": "1788318521114.329",
@@ -3695,6 +3695,24 @@
       "thoughts": "",
       "action": "还是起来了，把事情都做好（先把联通卡给搞好，然后照常打球），周四再请假",
       "result": "没",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
+      "id": "mxijarpxvw77c",
+      "date": "2026-12-10",
+      "emotions": [
+        "提防"
+      ],
+      "isDraft": false,
+      "createdAt": 1796966255351,
+      "updatedAt": 1796966292025,
+      "event": "有研发找就正常沟通，然后就是投一下简历修一下自己的小工具，但是效率确实低了一些",
+      "thoughts": "",
+      "action": "",
+      "result": "无",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
