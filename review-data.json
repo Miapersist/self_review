@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1796976889073,
+  "updatedAt": 1797212070111,
   "records": [
     {
       "id": "1788318521114.329",
@@ -3732,6 +3732,22 @@
       "thoughts": "",
       "action": "答应了，然后去退款了，下周请客就分开2份点呗，给他备注鸡胸和鸡腿",
       "result": "没，吃完然后晚上等他一起下班，我就直接回南沙了，把裤子给梦梦去洗了，然后打算周六去加个油的",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
+      "id": "mxmlinalz9tna",
+      "date": "2026-12-11",
+      "emotions": [],
+      "isDraft": true,
+      "createdAt": 1797211831768,
+      "updatedAt": 1797211835116,
+      "event": "回家在家里猛睡",
+      "thoughts": "",
+      "action": "",
+      "result": "",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
