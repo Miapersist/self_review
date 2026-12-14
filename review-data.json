@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1797218035564,
+  "updatedAt": 1797218726281,
   "records": [
     {
       "id": "1788318521114.329",
@@ -3825,6 +3825,22 @@
       "thoughts": "",
       "action": "告诉自己别想那么多，做下决定后不要回头，保持表面体面即可",
       "result": "无",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
+      "id": "mxmpbdcr4wow4",
+      "date": "2026-12-14",
+      "emotions": [],
+      "isDraft": true,
+      "createdAt": 1797218205684,
+      "updatedAt": 1797218216834,
+      "event": "跟ai聊天，最近有点迷茫，世俗的成功才能塑造自由，我在想现在的自由是否是在透支未来，应该如何迎合世俗变得成功？",
+      "thoughts": "",
+      "action": "",
+      "result": "",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
