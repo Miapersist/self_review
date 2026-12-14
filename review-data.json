@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1797212070111,
+  "updatedAt": 1797212447394,
   "records": [
     {
       "id": "1788318521114.329",
@@ -3740,14 +3740,17 @@
     {
       "id": "mxmlinalz9tna",
       "date": "2026-12-11",
-      "emotions": [],
-      "isDraft": true,
+      "emotions": [
+        "舒心",
+        "感激"
+      ],
+      "isDraft": false,
       "createdAt": 1797211831768,
-      "updatedAt": 1797211835116,
-      "event": "回家在家里猛睡",
+      "updatedAt": 1797212445876,
+      "event": "回家在家里猛睡，可能晚上熬的有点晚，所以睡都睡到了十点",
       "thoughts": "",
-      "action": "",
-      "result": "",
+      "action": "好好睡觉",
+      "result": "无",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
