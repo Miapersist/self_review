@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1797405896998,
+  "updatedAt": 1797406044822,
   "records": [
     {
       "id": "1788318521114.329",
@@ -3850,22 +3850,6 @@
       "selfDiscovery": ""
     },
     {
-      "id": "mxpt28hzke0v9",
-      "date": "2026-12-15",
-      "emotions": [],
-      "isDraft": true,
-      "createdAt": 0,
-      "updatedAt": 0,
-      "event": "跟妈妈l",
-      "thoughts": "",
-      "action": "",
-      "result": "",
-      "reframe": "",
-      "nextAction": "",
-      "nextResult": "",
-      "selfDiscovery": ""
-    },
-    {
       "id": "mxpt04t80zwel",
       "date": "2026-12-15",
       "emotions": [
@@ -3879,6 +3863,26 @@
       "thoughts": "",
       "action": "拍完之后去健身了，虽然搞到11点有点晚了，但是至少练了",
       "result": "没啥结果，一开始发小红书没啥反应",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
+      "id": "mxpt28hzke0v9",
+      "date": "2026-12-15",
+      "emotions": [
+        "孤单",
+        "冷静",
+        "平和"
+      ],
+      "isDraft": false,
+      "createdAt": 1797405909551,
+      "updatedAt": 1797406043692,
+      "event": "跟妈妈聊天，又聊到了未来要小孩的事情，哎，我这次做的稍微好一点的是情绪没有被带上头，有表达我的感受和对她的理解，妈妈也能比较好地跟我deeptalk了，最后也跟妈妈说了最近项目的变化情况，让她不用跟爸爸说。就是讲到了12点，又1点睡觉有点晚",
+      "thoughts": "",
+      "action": "谁不想像个男的一样，随便做点什么都能有自己的老婆和小孩，哎，我把这个情况跟妈妈说了，她也没得反驳，这个爱男的世界就是如此，希望2027年我能更强大更自由吧，有能力了再要小孩也有底气啊",
+      "result": "没有",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
