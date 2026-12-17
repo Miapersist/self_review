@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1797406555113,
+  "updatedAt": 1797485760202,
   "records": [
     {
       "id": "1788318521114.329",
@@ -3903,6 +3903,22 @@
       "thoughts": "",
       "action": "要在月底前把新的策略出来才行。",
       "result": "没有",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
+      "id": "mxr49doiq7lmz",
+      "date": "2026-12-16",
+      "emotions": [],
+      "isDraft": true,
+      "createdAt": 1797485187603,
+      "updatedAt": 1797485380142,
+      "event": "跟彭聊天了解了下他对工作和边界的理解，我猜他没跟领导反馈少资源，他说有反馈，但是事实一直没有资源来，并且在他看来，如果是上级派来的任务，都已经是他们考虑过的了，表面上还是得接受，不想接受也会被叼着干（边界是上级给的）；",
+      "thoughts": "",
+      "action": "",
+      "result": "",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
