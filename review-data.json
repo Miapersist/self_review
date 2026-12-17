@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1797486877248,
+  "updatedAt": 1797489251385,
   "records": [
     {
       "id": "1788318521114.329",
@@ -3922,6 +3922,25 @@
       "thoughts": "",
       "action": "工作态度摆平可能是：要正常干够八小时，任务来了就接着，干不完就尽量提高效率，再干不完就说明难处",
       "result": "回归当前规则下需要的工作态度吧",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
+      "id": "mxr5a0uhoktq0",
+      "date": "2026-12-17",
+      "emotions": [
+        "疲惫",
+        "烦恼"
+      ],
+      "isDraft": false,
+      "createdAt": 1797488961461,
+      "updatedAt": 1797489249200,
+      "event": "最近又是姨妈期将近，情绪又开始有些小的反复，还会做梦梦到前crush的投射，hai，赶紧过完这12月吧，应该就会好点了。",
+      "thoughts": "",
+      "action": "照常做事情，转移下注意力",
+      "result": "无",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
