@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1797564156351,
+  "updatedAt": 1797564650408,
   "records": [
     {
       "id": "1788318521114.329",
@@ -3999,6 +3999,22 @@
       "thoughts": "",
       "action": "没做什么，跟彭大哥和1崽闲聊，然后耗了羊毛，聊了点有的没的，稍微提起了一点精神",
       "result": "无",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
+      "id": "mxsfac4ilpr45",
+      "date": "2026-12-18",
+      "emotions": [],
+      "isDraft": true,
+      "createdAt": 1797564158279,
+      "updatedAt": 1797564166808,
+      "event": "今天中午本来不太想吃饭 但是想想可能会掉肌肉 还是吃饭吧；",
+      "thoughts": "",
+      "action": "",
+      "result": "",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
