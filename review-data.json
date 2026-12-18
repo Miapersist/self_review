@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1797559279443,
+  "updatedAt": 1797564156351,
   "records": [
     {
       "id": "1788318521114.329",
@@ -3992,13 +3992,13 @@
         "精疲力尽",
         "心灰意冷"
       ],
-      "isDraft": true,
+      "isDraft": false,
       "createdAt": 1797557925227,
-      "updatedAt": 1797557978670,
+      "updatedAt": 1797564155277,
       "event": "早上突然觉得世界上已经没有什么有意义的事情了，好无趣",
       "thoughts": "",
-      "action": "没做什么，跟彭大哥和1崽闲聊，然后耗了羊毛，",
-      "result": "",
+      "action": "没做什么，跟彭大哥和1崽闲聊，然后耗了羊毛，聊了点有的没的，稍微提起了一点精神",
+      "result": "无",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
