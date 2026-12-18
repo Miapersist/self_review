@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1797492534971,
+  "updatedAt": 1797559279443,
   "records": [
     {
       "id": "1788318521114.329",
@@ -3979,6 +3979,26 @@
       "thoughts": "",
       "action": "我放下了玩心，没有接龙去打球",
       "result": "没有结果",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
+      "id": "mxsbkogjq1zwy",
+      "date": "2026-12-18",
+      "emotions": [
+        "无精打采",
+        "精疲力尽",
+        "心灰意冷"
+      ],
+      "isDraft": true,
+      "createdAt": 1797557925227,
+      "updatedAt": 1797557978670,
+      "event": "早上突然觉得世界上已经没有什么有意义的事情了，好无趣",
+      "thoughts": "",
+      "action": "没做什么，跟彭大哥和1崽闲聊，然后耗了羊毛，",
+      "result": "",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
