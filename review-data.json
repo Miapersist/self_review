@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1797564650408,
+  "updatedAt": 1797564775533,
   "records": [
     {
       "id": "1788318521114.329",
@@ -4007,14 +4007,17 @@
     {
       "id": "mxsfac4ilpr45",
       "date": "2026-12-18",
-      "emotions": [],
-      "isDraft": true,
+      "emotions": [
+        "疲惫",
+        "无力"
+      ],
+      "isDraft": false,
       "createdAt": 1797564158279,
-      "updatedAt": 1797564166808,
+      "updatedAt": 1797564773977,
       "event": "今天中午本来不太想吃饭 但是想想可能会掉肌肉 还是吃饭吧；",
       "thoughts": "",
-      "action": "",
-      "result": "",
+      "action": "跟ai聊了一下，说随便干点小事，现在在搞点不动脑的小活",
+      "result": "无",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
