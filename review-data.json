@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1797564775533,
+  "updatedAt": 1797990236810,
   "records": [
     {
       "id": "1788318521114.329",
@@ -4017,6 +4017,25 @@
       "event": "今天中午本来不太想吃饭 但是想想可能会掉肌肉 还是吃饭吧；",
       "thoughts": "",
       "action": "跟ai聊了一下，说随便干点小事，现在在搞点不动脑的小活",
+      "result": "无",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
+      "id": "mxzgv91t4sw3o",
+      "date": "2026-12-19",
+      "emotions": [
+        "疲倦",
+        "烦躁"
+      ],
+      "isDraft": false,
+      "createdAt": 1797990084048,
+      "updatedAt": 1797990235914,
+      "event": "睡到中午，然后起来加班，给自己做吃的，期望平静地度过，实则都要退项了，也不知道在这加啥，纯粹责任心突然爆发。姐夫晚上也给我打了个电话，了解了下情况。",
+      "thoughts": "",
+      "action": "干呗，干了版方案出来交差。",
       "result": "无",
       "reframe": "",
       "nextAction": "",
