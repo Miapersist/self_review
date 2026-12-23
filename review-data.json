@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1797991623309,
+  "updatedAt": 1797991873092,
   "records": [
     {
       "id": "1788318521114.329",
@@ -4078,6 +4078,22 @@
       "thoughts": "",
       "action": "吃完饭各回各家",
       "result": "心情暂时稍微好一些了",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
+      "id": "mxzhsmg61sh5p",
+      "date": "2026-12-21",
+      "emotions": [],
+      "isDraft": true,
+      "createdAt": 1797991732025,
+      "updatedAt": 1797991760858,
+      "event": "好冷，回家做了晚餐吃，然后就早早躺在床上休息，",
+      "thoughts": "",
+      "action": "",
+      "result": "",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
