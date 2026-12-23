@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1797991488131,
+  "updatedAt": 1797991623309,
   "records": [
     {
       "id": "1788318521114.329",
@@ -4078,6 +4078,25 @@
       "thoughts": "",
       "action": "吃完饭各回各家",
       "result": "心情暂时稍微好一些了",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
+      "id": "mxzhpkpbm4eb6",
+      "date": "2026-12-22",
+      "emotions": [
+        "随和",
+        "知足"
+      ],
+      "isDraft": false,
+      "createdAt": 1797991501530,
+      "updatedAt": 1797991621011,
+      "event": "不太好的思绪（求而不得的感情、要变动的工作）在脑内一直转转转，在努力让自己平静地吃饭，冬至吃了酸奶碗，然后去健身了。回家听了会歌睡觉",
+      "thoughts": "",
+      "action": "运动完了之后稍微舒服点了，没那么多思绪了",
+      "result": "无",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
