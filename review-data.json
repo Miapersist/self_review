@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1798090433161,
+  "updatedAt": 1798093134798,
   "records": [
     {
       "id": "1788318521114.329",
@@ -4115,6 +4115,22 @@
       "thoughts": "",
       "action": "运动完了之后稍微舒服点了，没那么多思绪了",
       "result": "无",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
+      "id": "my1616p7z9uek",
+      "date": "2026-12-23",
+      "emotions": [],
+      "isDraft": true,
+      "createdAt": 1798092832129,
+      "updatedAt": 1798092832129,
+      "event": "距离离场越来越近，",
+      "thoughts": "",
+      "action": "",
+      "result": "",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
