@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1798093134798,
+  "updatedAt": 1798094020856,
   "records": [
     {
       "id": "1788318521114.329",
@@ -4123,14 +4123,16 @@
     {
       "id": "my1616p7z9uek",
       "date": "2026-12-23",
-      "emotions": [],
-      "isDraft": true,
+      "emotions": [
+        "冷静"
+      ],
+      "isDraft": false,
       "createdAt": 1798092832129,
-      "updatedAt": 1798092832129,
-      "event": "距离离场越来越近，",
+      "updatedAt": 1798094018638,
+      "event": "距离离项越来越近，反而越来越平静了，大家都是在焦虑里泡着，既然如此，快乐一天是一天，没必要把情绪带糟糕。",
       "thoughts": "",
-      "action": "",
-      "result": "",
+      "action": "干活+正常吃饭+运动",
+      "result": "无",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
