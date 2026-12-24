@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1797991873092,
+  "updatedAt": 1798090433161,
   "records": [
     {
       "id": "1788318521114.329",
@@ -4086,14 +4086,16 @@
     {
       "id": "mxzhsmg61sh5p",
       "date": "2026-12-21",
-      "emotions": [],
-      "isDraft": true,
+      "emotions": [
+        "放松"
+      ],
+      "isDraft": false,
       "createdAt": 1797991732025,
-      "updatedAt": 1797991760858,
-      "event": "好冷，回家做了晚餐吃，然后就早早躺在床上休息，",
+      "updatedAt": 1798090431321,
+      "event": "好冷，回家做了晚餐吃，然后就早早躺在床上休息，买了羽绒服和一些食物，看了会手机睡觉",
       "thoughts": "",
-      "action": "",
-      "result": "",
+      "action": "无",
+      "result": "无",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
