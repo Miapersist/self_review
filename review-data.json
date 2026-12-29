@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1798094020856,
+  "updatedAt": 1798503955350,
   "records": [
     {
       "id": "1788318521114.329",
@@ -4133,6 +4133,26 @@
       "thoughts": "",
       "action": "干活+正常吃饭+运动",
       "result": "无",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
+      "id": "my7yrh76jn1jg",
+      "date": "2026-12-23",
+      "emotions": [
+        "自在",
+        "舒心",
+        "感激"
+      ],
+      "isDraft": false,
+      "createdAt": 1798503868045,
+      "updatedAt": 1798503954782,
+      "event": "今天彭哥给请了被越秀风行的奶茶，确实风行老字号的奶就是好喝，桂花酿奶茶暖暖的好喝",
+      "thoughts": "",
+      "action": "说好要走之前安排下疯狂星期四，也给他带了杯无糖可乐",
+      "result": "心存感激+还完人情",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
