@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1798504313686,
+  "updatedAt": 1798504983158,
   "records": [
     {
       "id": "1788318521114.329",
@@ -4190,6 +4190,22 @@
       "thoughts": "",
       "action": "吃掉了，虽然第二天脸水肿了",
       "result": "幸福",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
+      "id": "my7z17i1pudd7",
+      "date": "2026-12-25",
+      "emotions": [],
+      "isDraft": true,
+      "createdAt": 1798504818072,
+      "updatedAt": 1798504832572,
+      "event": "去十中买了菜，现在的茼蒿好贵啊，15块一斤了",
+      "thoughts": "",
+      "action": "",
+      "result": "",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
