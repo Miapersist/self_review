@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1798507089406,
+  "updatedAt": 1798507189630,
   "records": [
     {
       "id": "1788318521114.329",
@@ -4238,14 +4238,17 @@
     {
       "id": "my80o16kjru9x",
       "date": "2026-12-26",
-      "emotions": [],
-      "isDraft": true,
+      "emotions": [
+        "放松",
+        "有福"
+      ],
+      "isDraft": false,
       "createdAt": 1798507066979,
-      "updatedAt": 1798507087369,
-      "event": "在家晚睡+猛补觉，没什么活动，b",
+      "updatedAt": 1798507187890,
+      "event": "在家晚睡+猛补觉，没什么活动，晚上跟爸爸妈妈去逛了街吃了羊肉煲，家门口开的这个木瓜羊肉煲挺好吃的，吃饱了也劝了爸妈打包第二天吃。",
       "thoughts": "",
-      "action": "",
-      "result": "",
+      "action": "吃好吃的，陪爸妈走走",
+      "result": "没什么结果",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
