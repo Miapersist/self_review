@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1798504154585,
+  "updatedAt": 1798504313686,
   "records": [
     {
       "id": "1788318521114.329",
@@ -4172,6 +4172,24 @@
       "thoughts": "",
       "action": "给小猫拍照发给爸妈和朋友看hhh",
       "result": "大家都觉得可爱",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
+      "id": "my7yxr48p7ure",
+      "date": "2026-12-24",
+      "emotions": [
+        "有福"
+      ],
+      "isDraft": false,
+      "createdAt": 1798504158802,
+      "updatedAt": 1798504312722,
+      "event": "平安夜开车回家见爸妈咯，一路上都很顺利，一杯肯悦咖啡搞定。\n就中途停了一次喝了点水抽了根烟；\n回到家妈妈给我买了一堆昌大昌的好吃的，还有一个烤鸡翅哈哈哈，因为她说金水说她好吃就也给我买一个试试（妈妈的爱就是投喂）",
+      "thoughts": "",
+      "action": "吃掉了，虽然第二天脸水肿了",
+      "result": "幸福",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
