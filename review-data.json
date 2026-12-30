@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1798609112541,
+  "updatedAt": 1798610691835,
   "records": [
     {
       "id": "1788318521114.329",
@@ -4313,14 +4313,17 @@
     {
       "id": "my9pe2awhnfk3",
       "date": "2026-12-29",
-      "emotions": [],
-      "isDraft": true,
+      "emotions": [
+        "平静",
+        "感激"
+      ],
+      "isDraft": false,
       "createdAt": 1798609056536,
-      "updatedAt": 1798609064230,
-      "event": "姐夫晚上给我打电话，说让我",
+      "updatedAt": 1798610689783,
+      "event": "姐夫晚上给我打电话，说让我不用着急，大环境如此，先在黄埔待着，年后可以去宁波找他",
       "thoughts": "",
-      "action": "",
-      "result": "",
+      "action": "答应了，并且电话后回复了姐夫，告知他我心态正常",
+      "result": "未知",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
