@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1798593351712,
+  "updatedAt": 1798609051982,
   "records": [
     {
       "id": "1788318521114.329",
@@ -4294,14 +4294,17 @@
     {
       "id": "my9fzxv95spi5",
       "date": "2026-12-29",
-      "emotions": [],
-      "isDraft": true,
+      "emotions": [
+        "舒心",
+        "满足"
+      ],
+      "isDraft": false,
       "createdAt": 1798593285582,
-      "updatedAt": 1798593285582,
-      "event": "晚上想吃",
+      "updatedAt": 1798609050270,
+      "event": "晚上想吃烧烤，一开始在吃锅巴+麦片，后面还是点了烧烤，不过有券这次还不错，20块一个🐑腰+鱿鱼+鸡胗，这次的羊腰还挺大",
       "thoughts": "",
-      "action": "",
-      "result": "",
+      "action": "不勉强自己去健身房了，稍微收拾了一下家里，然后就边看视频边吃烧烤，后面还唱了会歌",
+      "result": "终于开心了不少",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
