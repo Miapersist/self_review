@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1798514054560,
+  "updatedAt": 1798593351712,
   "records": [
     {
       "id": "1788318521114.329",
@@ -4286,6 +4286,22 @@
       "thoughts": "",
       "action": "平静地过自己的生活，保持运动和正常的吃饭睡觉和出行",
       "result": "无",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
+      "id": "my9fzxv95spi5",
+      "date": "2026-12-29",
+      "emotions": [],
+      "isDraft": true,
+      "createdAt": 1798593285582,
+      "updatedAt": 1798593285582,
+      "event": "晚上想吃",
+      "thoughts": "",
+      "action": "",
+      "result": "",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
