@@ -1,6 +1,6 @@
 {
   "v": 4,
-  "updatedAt": 1798610691835,
+  "updatedAt": 1798610821607,
   "records": [
     {
       "id": "1788318521114.329",
@@ -4324,6 +4324,24 @@
       "thoughts": "",
       "action": "答应了，并且电话后回复了姐夫，告知他我心态正常",
       "result": "未知",
+      "reframe": "",
+      "nextAction": "",
+      "nextResult": "",
+      "selfDiscovery": ""
+    },
+    {
+      "id": "my9qdbdcw35si",
+      "date": "2026-12-30",
+      "emotions": [
+        "舒心"
+      ],
+      "isDraft": false,
+      "createdAt": 1798610700305,
+      "updatedAt": 1798610819783,
+      "event": "最后一天，听同事一说可以休个年假，所以把明天调了，这几天终于可以在冬天睡个懒觉了！明天还可以白天去健身下",
+      "thoughts": "",
+      "action": "立马问请假流程",
+      "result": "无",
       "reframe": "",
       "nextAction": "",
       "nextResult": "",
